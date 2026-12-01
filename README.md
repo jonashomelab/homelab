@@ -14,3 +14,6 @@ Mein Lern- und Praxis Tagebuch für den IT-Quereinstieg
 git add README.md
 git commit -m "GitHub-Einrichtung dokumentiert"
 git push
+## 30.11.2026: Einheit 1.8 Dienste und Autostart
+- Get-Service zeigt 106 laufende Dienste
+- Autostart (Task-Manager): jusched.exe (Java-Update), ChatGPT Desktop, Lively Wallpaper

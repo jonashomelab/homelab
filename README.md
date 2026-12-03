@@ -17,3 +17,10 @@ git push
 ## 30.11.2026: Einheit 1.8 Dienste und Autostart
 - Get-Service zeigt 106 laufende Dienste
 - Autostart (Task-Manager): jusched.exe (Java-Update), ChatGPT Desktop, Lively Wallpaper
+## 1.12.2026: Abschlussaufgabe Stufe 1
+Prozess gefunden (PID, Startzeit), Protokoll ausgelesen, SHA-256-Prüfsumme 
+einer laufenden Datei gebildet und erklärt, was sie beweist. Stufe 1 bestanden.## Do 3.12.2026: Einheit 2.1, VM haerten (Demo Stufe 1)
+- Zweiten Nutzer 'wartung' angelegt (ohne sudo-Rechte)
+- SSH-Schluessel-Anmeldung eingerichtet und getestet (ssh-copy-id)
+- Passwort-Login in sshd_config deaktiviert (PasswordAuthentication no)
+- Firewall (ufw) aktiviert, nur SSH erlaubt

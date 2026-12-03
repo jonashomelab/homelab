@@ -24,3 +24,9 @@ einer laufenden Datei gebildet und erklärt, was sie beweist. Stufe 1 bestanden.
 - SSH-Schluessel-Anmeldung eingerichtet und getestet (ssh-copy-id)
 - Passwort-Login in sshd_config deaktiviert (PasswordAuthentication no)
 - Firewall (ufw) aktiviert, nur SSH erlaubt
+
+## Do 3.12.2026: Einheit 2.2, Updates und Zeitsync (apt, chrony)
+- apt update / apt upgrade kennengelernt (Paketverwaltung)
+- Fehler gefunden: Systemuhr war seit 30.11. stehengeblieben
+- Ursache gefunden ueber timedatectl, behoben durch Neustart von chrony
+- 37 Pakete erfolgreich aktualisiert

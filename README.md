@@ -30,3 +30,9 @@ einer laufenden Datei gebildet und erklärt, was sie beweist. Stufe 1 bestanden.
 - Fehler gefunden: Systemuhr war seit 30.11. stehengeblieben
 - Ursache gefunden ueber timedatectl, behoben durch Neustart von chrony
 - 37 Pakete erfolgreich aktualisiert
+
+## Fr 4.12.2026: Einheit 2.3, Nutzerverwaltung und Rechte
+- groups, usermod -aG (append statt ueberschreiben) kennengelernt
+- chmod in Zahlen verstanden: r=4 w=2 x=1, an echten ls -la Rechten geuebt (750, 600, 700, 644)
+- chown erklaert: aendert Besitzer/Gruppe, nicht die Rechte
+- SSH-Passphrase vertieft: Offline-Knacken (Datei noetig) vs Online-Bruteforce beim Passwort

@@ -25,6 +25,8 @@ einer laufenden Datei gebildet und erklärt, was sie beweist. Stufe 1 bestanden.
 - Passwort-Login in sshd_config deaktiviert (PasswordAuthentication no)
 - Firewall (ufw) aktiviert, nur SSH erlaubt
 
+
+
 ## Do 3.12.2026: Einheit 2.2, Updates und Zeitsync (apt, chrony)
 - apt update / apt upgrade kennengelernt (Paketverwaltung)
 - Fehler gefunden: Systemuhr war seit 30.11. stehengeblieben
@@ -36,3 +38,11 @@ einer laufenden Datei gebildet und erklärt, was sie beweist. Stufe 1 bestanden.
 - chmod in Zahlen verstanden: r=4 w=2 x=1, an echten ls -la Rechten geuebt (750, 600, 700, 644)
 - chown erklaert: aendert Besitzer/Gruppe, nicht die Rechte
 - SSH-Passphrase vertieft: Offline-Knacken (Datei noetig) vs Online-Bruteforce beim Passwort
+
+## So 6.12.2026: Mac-Entwicklungsumgebung
+- LM Studio 0.4.30 installiert, beschädigten Download nicht umgangen, sondern neu geladen (Integrität)
+- Server abgesichert: nur localhost, CORS und MCPs aus, Auto-Unload nach 5 Minuten (Attack Surface, Least Privilege)
+- Modellwahl nach RAM-Rechnung: Qwen3.6 27B, MLX, 4-bit, 16 GB
+- Geprüft: Homebrew, Git, Python 3.15; neu: gh, Anmeldung per Browser (OAuth Device Flow, Token im Schlüsselbund)
+- venv verstanden und getestet; Repo meine-projekte privat auf GitHub gebracht
+- Rote Prüfung (Python 3.9 End of Life) analysiert, Patch geprüft und gepusht, Prüfung grün; lokal 107 passed, 8 skipped

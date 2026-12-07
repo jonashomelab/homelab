@@ -11,22 +11,22 @@ Mein Lern- und Praxis Tagebuch für den IT-Quereinstieg
 - Öffentlichen SSH-Schlüssel hinterlegt, damit ich mich ohne Passwort, aber sicher mit GitHub verbinde.
 - Repository "homelab" erstellt und per `git clone` auf den Mac geholt.
 - Mit `git add`, `git commit` und `git push` die erste Änderung hochgeladen.
+```bash 
 git add README.md
 git commit -m "GitHub-Einrichtung dokumentiert"
 git push
+```
 ## 30.11.2026: Einheit 1.8 Dienste und Autostart
 - Get-Service zeigt 106 laufende Dienste
 - Autostart (Task-Manager): jusched.exe (Java-Update), ChatGPT Desktop, Lively Wallpaper
 ## 1.12.2026: Abschlussaufgabe Stufe 1
 Prozess gefunden (PID, Startzeit), Protokoll ausgelesen, SHA-256-Prüfsumme 
-einer laufenden Datei gebildet und erklärt, was sie beweist. Stufe 1 bestanden.## Do 3.12.2026: Einheit 2.1, VM haerten (Demo Stufe 1)
+einer laufenden Datei gebildet und erklärt, was sie beweist. Stufe 1 bestanden.
+## Do 3.12.2026: Einheit 2.1, VM haerten (Demo Stufe 1)
 - Zweiten Nutzer 'wartung' angelegt (ohne sudo-Rechte)
 - SSH-Schluessel-Anmeldung eingerichtet und getestet (ssh-copy-id)
 - Passwort-Login in sshd_config deaktiviert (PasswordAuthentication no)
 - Firewall (ufw) aktiviert, nur SSH erlaubt
-
-
-
 ## Do 3.12.2026: Einheit 2.2, Updates und Zeitsync (apt, chrony)
 - apt update / apt upgrade kennengelernt (Paketverwaltung)
 - Fehler gefunden: Systemuhr war seit 30.11. stehengeblieben
